@@ -139,6 +139,16 @@ Automated video creation saves time by handling complex, time-consuming tasks li
 
 Customizable branding personalizes videos with brand colors, logos, fonts, and more through templates, creating consistent on-brand videos reinforcing visual identity. The platform excels at turning long-form content like blog posts into shareable marketing and social media videos rapidly. Share brand stories through video storytelling designed to captivate audiences, with videos created using optimization techniques for maximum impact. Whether creating content for video marketing at scale or need quick social media clips, Pictory handles the tedious production work so creators can focus on strategy and messaging.
 
+## **[videos.social](https://videos.social/?utm_source=hhi23312-ai-video-creation-tools&utm_medium=directory&utm_campaign=listing-wave-d)**
+Turn blogs, PDFs, and prompts into editable faceless videos.
+
+videos.social is for content marketers and social short-form: paste a blog, PDF, or prompt and get an editable script, storyboard, and voiceover instead of a locked one-shot regenerate.
+
+- **Best for:** creators and marketing teams who need long-form to short video without a reshoot.
+- **Start:** free first render; credit packs from $10; 1 credit = 1 render.
+
+One export is enough to judge the cut before buying.
+
 ## **[DeepSwap](https://www.deepswap.ai)**
 
 The face swap specialist with 90% similarity and multi-face support.
